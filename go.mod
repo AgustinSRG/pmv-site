@@ -1,6 +1,6 @@
 module github.com/google/docsy-example
 
-go 1.12
+go 1.27
 
 require (
 	github.com/google/docsy v0.11.0 // indirect
